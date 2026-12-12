@@ -3,7 +3,7 @@
   <img alt="Moustafa Elkoushy, AI product engineer. I build AI products, and I make the AI check its own work." src="./assets/header-light.svg">
 </picture>
 
-**Case studies and the full portfolio: [elkushi.github.io](https://elkushi.github.io)** · also in [العربية](https://elkushi.github.io/ar/) and [русский](https://elkushi.github.io/ru/)
+**Case studies and the full portfolio: [elkushi.github.io](https://elkushi.github.io)** · also in [العربية](https://elkushi.github.io/ar/) and [русский](https://elkushi.github.io/ru/) · design work on **[Behance](https://www.behance.net/mostafaelkoushy)**
 
 I build AI products end to end, from design to production. Most of them run
 on Claude Code. An agent reads a written procedure,
